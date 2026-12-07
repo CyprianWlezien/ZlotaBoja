@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Neon Awards 2026 — Twoje nagrody streamingu." />
+    <title>Neon Awards 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="site-header">
+      <a class="logo" href="home.html" aria-label="Neon Awards, strona główna"><span>NEON</span> AWARDS<sup>26</sup></a>
+      <nav aria-label="Główna nawigacja">
+        <a href="category.html?category=0">Głosowanie</a>
+        <a href="#zasady">Zasady</a>
+      </nav>
+      <a class="header-cta" href="category.html?category=0">ZAGŁOSUJ <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow"><span></span> EDYCJA 01 / 2026</p>
+        <div class="hero-main">
+          <h1 id="hero-title">TO WASZ<br /><em>STREAM.</em><br />TO WASZE<br />NAGRODY.</h1>
+          <div class="hero-info">
+            <p>Najgłośniejsze osobowości, najważniejsze momenty i gry, o których wszyscy mówili.</p>
+            <a href="category.html?category=0" class="round-button" aria-label="Przejdź do głosowania">↓</a>
+          </div>
+        </div>
+        <div class="ticker" aria-hidden="true"><span>GŁOSUJ • TWÓRZ • BĄDŹ CZĘŚCIĄ • NEON AWARDS • </span><span>GŁOSUJ • TWÓRZ • BĄDŹ CZĘŚCIĄ • NEON AWARDS • </span></div>
+      </section>
+
+      <section class="start-section" id="glosowanie">
+        <p class="eyebrow"><span></span> GŁOSOWANIE OTWARTE</p>
+        <h2>GOTOWY, BY<br /><em>WYBRAĆ?</em></h2>
+        <p>Oddaj głos w czterech kategoriach. Każda z nich ma własną stronę — możesz wracać i zmieniać decyzję do momentu zatwierdzenia.</p>
+        <a class="start-button" href="category.html?category=0">ROZPOCZNIJ GŁOSOWANIE <span>→</span></a>
+      </section>
+
+      <section class="closing" id="zasady">
+        <p class="eyebrow"><span></span> WYNIKI 14.12.2026</p>
+        <h2>SPOTKAJMY SIĘ<br />NA <em>FINALE.</em></h2>
+        <p>Głosowanie trwa do 8 grudnia, 23:59.<br />Dziękujemy, że współtworzysz tę społeczność.</p>
+      </section>
+    </main>
+    <script>if (!localStorage.getItem('neon-awards-username')) location.replace('index.html');</script>
+
+  </body>
+</html>
