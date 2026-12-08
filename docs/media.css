@@ -28,4 +28,5 @@
 .result-count{flex:none;color:#eee06d;font:800 19px/1 Manrope,sans-serif;white-space:nowrap}
 .result-count span{font:600 11px Manrope,sans-serif;color:#d7d4be}
 .results-empty{color:#f5f2e7}
+.admin-page{color:#f5f2e7}.admin-note{color:#cbd2dc}.admin-category-top,.admin-category label,.admin-fields label{color:#e5e9ef}.admin-input{background:#081525;color:#f5f2e7}.admin-input::placeholder{color:#a6b4c5;opacity:1}.admin-nominee{background:#0b192b;color:#f5f2e7}.admin-nominee input[type="file"]{color:#e5e9ef;max-width:100%}.admin-page .icon-button,.admin-page .add-nominee{color:#eee06d;border-color:#aaa05c}.admin-page .delete-button,.admin-page .reset-button{color:#ffb1a7;border-color:#e39187}.admin-page .admin-results{background:#0b192b;color:#f5f2e7}.page-nominees .nominee-pick{color:#f5f2e7}
 @media (max-width:700px){.page-nominees{gap:12px}.page-nominees .avatar{height:auto;aspect-ratio:16/10}.page-nominees .nominee-pick{min-height:96px;align-items:flex-start;flex-direction:column;padding:12px}.page-nominees .nominee-name{font-size:13px}.page-nominees .pick-label{padding:7px 8px}}
