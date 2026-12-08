@@ -12,7 +12,7 @@ function youtubeId(value) { try { const url = new URL(value); if (!['https:', 'h
 if (!category) { location.href = 'home.html'; } else {
   const title = category.title.replace(' ', '<br><em>') + '</em>';
   document.querySelector('#category-title').innerHTML = title;
-  document.title = `${category.title} — Neon Awards`;
+  document.title = `${category.title} — Złota Boja`;
   const progress = document.querySelector('#progress'); if (progress) progress.textContent = `KROK ${String(index + 1).padStart(2,'0')} / ${String(categories.length).padStart(2,'0')}`;
   const number = document.querySelector('#category-number'); if (number) number.textContent = `KATEGORIA ${String(index + 1).padStart(2,'0')}`;
   document.querySelectorAll('a[href="index.html"]').forEach(link => link.href = 'home.html'); const back = document.querySelector('#back-link'); if (back && index > 0) { back.href = `category.html?category=${index - 1}`; back.textContent = '← POPRZEDNIA KATEGORIA'; }
