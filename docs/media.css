@@ -1,4 +1,20 @@
 .avatar video,.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#111}.admin-preview video,.admin-preview img{width:100%;height:100%;object-fit:contain;background:#111}.admin-fields{grid-template-columns:1fr 72px 1fr 1fr 1fr 1fr}.media-url{min-width:120px}.file-label{min-width:120px}.admin-preview{background:var(--card-color)}
 .admin-results{margin-top:45px;padding:23px;background:var(--ink);color:var(--paper)}.admin-results>p{color:var(--acid);margin:0 0 12px}.admin-results h2{font:800 47px Syne,sans-serif;letter-spacing:-.06em;margin:0 0 19px}.admin-results h2 span{font:500 11px 'DM Mono';letter-spacing:.05em}.result-list{border-top:1px solid rgba(255,255,255,.28)}.result-list>div{display:flex;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:13px}.result-list strong{color:var(--acid)}
+.avatar iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#111;z-index:1}.nominee-card{cursor:default}.nominee-card:hover{transform:none}.nominee-pick{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;background:transparent;color:inherit;border:0;text-align:left;cursor:pointer;font:inherit}.nominee-pick[aria-pressed="true"]{background:#18314d;outline:2px solid #eee06d;outline-offset:-2px}.pick-label{padding:10px;font:700 10px 'DM Mono',monospace;color:#eee06d;white-space:nowrap}.admin-preview span{font-size:16px}
 @media (max-width:900px){.admin-fields{grid-template-columns:1fr 72px 1fr}.admin-nominee{grid-template-columns:110px 1fr}.admin-nominee>.delete-button{grid-column:2;justify-self:start}}
 @media (max-width:700px){.admin-heading{display:block}.admin-heading .admin-primary{margin-top:25px}.admin-category{padding:16px}.admin-category-top{align-items:flex-start;gap:15px}.admin-nominee{grid-template-columns:1fr;padding:12px}.admin-preview{height:180px}.admin-fields{grid-template-columns:1fr}.admin-nominee>.delete-button{grid-column:auto}.admin-footer{display:block}.admin-footer .admin-primary{display:inline-block;margin-top:15px}}
+
+/* Voting cards: the player and the voting action are separate, so playback
+   never selects a nominee. Contain keeps the complete video frame visible. */
+.page-nominees{gap:20px;align-items:stretch}
+.page-nominees .nominee-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#101f32;border:1px solid #625d3d;box-shadow:0 12px 30px #0004;transition:border-color .2s,box-shadow .2s}
+.page-nominees .nominee-card:hover,.page-nominees .nominee-card:focus-within{border-color:#e4cf6b;box-shadow:0 12px 34px #0006}
+.page-nominees .avatar{width:100%;height:auto;aspect-ratio:16/10;padding:0;display:block;background:#050b13;letter-spacing:normal}
+.page-nominees .avatar::after{content:none}
+.page-nominees .avatar video,.page-nominees .avatar img{width:100%;height:100%;object-fit:contain;background:#050b13}
+.page-nominees .nominee-pick{flex:1;min-height:84px;padding:17px 18px;gap:12px;background:linear-gradient(145deg,#172b43,#0e1d30);border-top:1px solid #504d39}
+.page-nominees .nominee-name{padding:0;font:700 15px/1.4 Montserrat,Manrope,sans-serif;letter-spacing:0;overflow-wrap:anywhere}
+.page-nominees .pick-label{flex:none;padding:9px 10px;border:1px solid #857c4f;color:#eee06d;font-size:10px;letter-spacing:.04em}
+.page-nominees .nominee-pick:hover .pick-label,.page-nominees .nominee-pick[aria-pressed="true"] .pick-label{background:#eee06d;color:#102038;border-color:#eee06d}
+.page-nominees .nominee-pick:focus-visible{outline:2px solid #eee06d;outline-offset:-3px}
+@media (max-width:700px){.page-nominees{gap:12px}.page-nominees .avatar{height:auto;aspect-ratio:16/10}.page-nominees .nominee-pick{min-height:96px;align-items:flex-start;flex-direction:column;padding:12px}.page-nominees .nominee-name{font-size:13px}.page-nominees .pick-label{padding:7px 8px}}
