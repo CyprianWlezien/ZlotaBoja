@@ -17,4 +17,15 @@
 .page-nominees .pick-label{flex:none;padding:9px 10px;border:1px solid #857c4f;color:#eee06d;font-size:10px;letter-spacing:.04em}
 .page-nominees .nominee-pick:hover .pick-label,.page-nominees .nominee-pick[aria-pressed="true"] .pick-label{background:#eee06d;color:#102038;border-color:#eee06d}
 .page-nominees .nominee-pick:focus-visible{outline:2px solid #eee06d;outline-offset:-3px}
+.admin-results{background:#0b192b;color:#f5f2e7;border:1px solid #827642}
+.admin-results>p{color:#eee06d}.admin-results h2{color:#f5f2e7}
+.results-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.result-category{min-width:0;background:#14263c;border:1px solid #665f3f;padding:18px}
+.result-category h3{margin:0 0 12px;color:#eee06d;font:700 16px/1.35 Montserrat,Manrope,sans-serif;overflow-wrap:anywhere}
+.result-category ul{padding:0;margin:0;list-style:none;border-top:1px solid #ffffff24}
+.result-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #ffffff1c}
+.result-name{min-width:0;overflow-wrap:anywhere;font:500 14px/1.4 Manrope,sans-serif;color:#f5f2e7}
+.result-count{flex:none;color:#eee06d;font:800 19px/1 Manrope,sans-serif;white-space:nowrap}
+.result-count span{font:600 11px Manrope,sans-serif;color:#d7d4be}
+.results-empty{color:#f5f2e7}
 @media (max-width:700px){.page-nominees{gap:12px}.page-nominees .avatar{height:auto;aspect-ratio:16/10}.page-nominees .nominee-pick{min-height:96px;align-items:flex-start;flex-direction:column;padding:12px}.page-nominees .nominee-name{font-size:13px}.page-nominees .pick-label{padding:7px 8px}}
