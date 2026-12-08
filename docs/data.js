@@ -111,7 +111,7 @@ const DEFAULT_CATEGORIES = [
       {
         "name": "Bracia WRC",
         "color": "#8c9eeb",
-        "video": "../filmy/Najbardziej przypałowa sytuacja-20261205T202045Z-1-001/Najbardziej przypałowa sytuacja/bracia WRC.mp4"
+        "video": "https://pub-47e4c3e4f20e40e68ce30fc1c92d5406.r2.dev/bracia-wrc.mp4"
       },
       {
         "name": "Incydent drzwiowy",
