@@ -25,7 +25,7 @@ async function getSupabaseClient() {
         if (signInError) throw signInError;
       }
       return client;
-    });
+    }).catch(error => { clientPromise = null; throw error; });
   }
   return clientPromise;
 }
