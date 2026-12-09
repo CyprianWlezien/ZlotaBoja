@@ -1,5 +1,5 @@
 if (!localStorage.getItem('neon-awards-username')) location.replace('index.html');
-for (const stylesheet of ['theme.css', 'media.css']) { const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = stylesheet; document.head.append(link); }
+for (const stylesheet of ['theme.css', 'media.css', 'category-marine.css']) { const link = document.createElement('link'); link.rel = 'stylesheet'; link.href = stylesheet; document.head.append(link); }
 const categories = window.NeonData ? NeonData.getCategories() : [];
 const params = new URLSearchParams(location.search);
 const legacyIndex = document.body.dataset.category;
