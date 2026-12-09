@@ -23,3 +23,8 @@
 @media(max-width:600px){.category-body .vote-page::before{height:420px;background-size:100% 100%,100% auto;background-position:center,center 60px}}
 .category-body .vote-page::before{background-position:center,center top}
 @media(max-width:600px){.category-body .vote-page::before{background-position:center,center top}}
+.category-body .page-nominees .nominee-card.has-surprise{overflow:visible;z-index:2}
+.category-body .nominee-card.has-surprise .avatar{overflow:hidden;border-radius:12px 12px 0 0}
+.category-body .nominee-card.has-surprise .nominee-pick{border-radius:0 0 12px 12px}
+.category-body .nominee-surprise{position:absolute;z-index:3;top:-35px;right:-14px;height:clamp(125px,14vw,200px);width:auto;max-width:none;object-fit:contain;pointer-events:none;filter:drop-shadow(0 4px 5px #0009)}
+@media(max-width:600px){.category-body .nominee-surprise{height:145px;right:-8px;top:-28px}}
