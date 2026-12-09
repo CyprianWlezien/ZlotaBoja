@@ -30,3 +30,5 @@
 @media(max-width:600px){.category-body .nominee-surprise{height:145px;right:-8px;top:-28px}}
 .category-body .nominee-surprise{height:95%;width:auto;top:auto;bottom:0;right:-14px;max-height:none;object-fit:contain;object-position:bottom right}
 @media(max-width:600px){.category-body .nominee-surprise{height:90%;right:-8px;top:auto;bottom:0}}
+.category-body .nominee-surprise{right:clamp(-70px,-7vw,-40px)}
+@media(max-width:600px){.category-body .nominee-surprise{right:-22px}}

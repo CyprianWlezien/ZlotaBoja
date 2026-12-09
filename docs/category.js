@@ -20,16 +20,17 @@ if (!category) { location.href = 'home.html'; } else {
   function render() { nominees.innerHTML = category.nominees.map((nominee, i) => `<article class="nominee nominee-card"><div class="avatar" style="--card-color:${escapeText(nominee.color)}">${media(nominee)}</div><button class="nominee-pick" type="button" data-nominee="${i}" aria-pressed="${picks[index] === i}"><span class="nominee-name">${escapeText(nominee.name)}</span><span class="pick-label">${picks[index] === i ? '✓ WYBRANO' : 'ODDAJ GŁOS'}</span></button></article>`).join(''); const picked = picks[index]; next.disabled = picked === undefined; status.textContent = picked === undefined ? 'WYBIERZ KANDYDATA' : `WYBRANO: ${category.nominees[picked].name.toUpperCase()}`; }
   nominees.addEventListener('click', event => { const button = event.target.closest('.nominee-pick'); if (!button) return; picks[index] = Number(button.dataset.nominee); localStorage.setItem('neon-awards-votes', JSON.stringify(picks)); nominees.querySelectorAll('.nominee-pick').forEach(item => { const selected = Number(item.dataset.nominee) === picks[index]; item.setAttribute('aria-pressed', String(selected)); item.querySelector('.pick-label').textContent = selected ? '✓ WYBRANO' : 'ODDAJ GŁOS'; }); next.disabled = false; status.textContent = `WYBRANO: ${category.nominees[picks[index]].name.toUpperCase()}`; });
   next.addEventListener('click', () => { location.href = index === categories.length - 1 ? 'summary.html' : `category.html?category=${index + 1}`; }); render();
-  // Choose one card or the extra empty option once per page load.
+  // Choose at most one matching nominee, or the extra empty option.
   const cards = nominees.querySelectorAll('.nominee-card');
-  const surpriseIndex = Math.floor(Math.random() * (cards.length + 1));
-  if (surpriseIndex < cards.length) {
+  const matchingCards = Array.from(cards).filter((card, i) => /\bmorek\b/iu.test(category.nominees[i].name));
+  const surpriseIndex = Math.floor(Math.random() * (matchingCards.length + 1));
+  if (surpriseIndex < matchingCards.length) {
     const surprise = document.createElement('img');
     surprise.className = 'nominee-surprise';
     surprise.src = 'assets/morek-w-kasku.png';
     surprise.alt = '';
     surprise.setAttribute('aria-hidden', 'true');
-    cards[surpriseIndex].classList.add('has-surprise');
-    cards[surpriseIndex].appendChild(surprise);
+    matchingCards[surpriseIndex].classList.add('has-surprise');
+    matchingCards[surpriseIndex].appendChild(surprise);
   }
 }
