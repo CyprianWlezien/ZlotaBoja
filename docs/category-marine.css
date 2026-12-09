@@ -28,3 +28,5 @@
 .category-body .nominee-card.has-surprise .nominee-pick{border-radius:0 0 12px 12px}
 .category-body .nominee-surprise{position:absolute;z-index:3;top:-35px;right:-14px;height:clamp(125px,14vw,200px);width:auto;max-width:none;object-fit:contain;pointer-events:none;filter:drop-shadow(0 4px 5px #0009)}
 @media(max-width:600px){.category-body .nominee-surprise{height:145px;right:-8px;top:-28px}}
+.category-body .nominee-surprise{height:95%;width:auto;top:auto;bottom:0;right:-14px;max-height:none;object-fit:contain;object-position:bottom right}
+@media(max-width:600px){.category-body .nominee-surprise{height:90%;right:-8px;top:auto;bottom:0}}
