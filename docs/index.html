@@ -1,2 +1,39 @@
 <!doctype html>
-<html lang="pl"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="Zaloguj się do głosowania Złota Boja." /><title>Logowanie — Złota Boja</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="theme.css" /></head><body class="login-body"><div class="noise"></div><header class="site-header"><a class="logo" href="index.html" aria-label="Złota Boja, logowanie"><span>ZŁOTA</span> BOJA</a><span class="mono progress">ZALOGUJ SIĘ</span></header><main class="login-page"><p class="eyebrow"><span></span> WITAJ W ZŁOTEJ BOI</p><h1>ZACZNIJ<br /><em>GŁOSOWANIE.</em></h1><p>Podaj nazwę użytkownika, aby rozpocząć. Będzie ona użyta do zapisania Twojego głosu na końcu.</p><form id="login-form"><label for="username">Nazwa użytkownika</label><input id="username" name="username" minlength="2" maxlength="32" autocomplete="username" required placeholder="np. TwojaNazwa" /><button id="vote-button" type="submit">PRZEJDŹ DO GŁOSOWANIA <span>→</span></button><p id="form-message" role="status" aria-live="polite"></p></form></main><script src="data.js"></script><script src="login.js"></script></body></html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wejdź do Złotej Boi i wybierz ulubione wspólne momenty.">
+  <title>Witaj — Złota Boja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="entry.css">
+</head>
+<body class="login-body entry-body">
+  <header class="entry-header">
+    <a class="entry-logo" href="index.html"><img src="assets/logo-boja-nowe.png" alt=""> ZŁOTA BOJA</a>
+    <span class="entry-header-label">NASZ WSPÓLNY PLEBISCYT</span>
+  </header>
+  <main class="entry-main">
+    <section class="entry-content" aria-labelledby="entry-title">
+      <p class="entry-kicker">WITAJ W ZŁOTEJ BOI</p>
+      <h1 id="entry-title">DOBRZE,<br>ŻE <em>JESTEŚ.</em></h1>
+      <p class="entry-description">Przypomnijmy sobie chwile, które udało nam się nagrać. Podaj swoją nazwę i wybierz ulubione filmiki.</p>
+      <form id="login-form" class="entry-form">
+        <label for="username">Twoja nazwa</label>
+        <div class="entry-form-row">
+          <input id="username" name="username" minlength="2" maxlength="32" autocomplete="username" required placeholder="Wpisz swoją nazwę">
+          <button id="vote-button" type="submit">WEJDŹ NA STRONĘ</button>
+        </div>
+        <p id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

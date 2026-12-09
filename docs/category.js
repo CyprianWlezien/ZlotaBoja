@@ -10,8 +10,7 @@ const initials = name => name.replace(/[^A-Za-zĄĆĘŁŃÓŚŹŻ0-9]/g, '').sli
 const escapeText = value => String(value || '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 function youtubeId(value) { try { const url = new URL(value); if (!['https:', 'http:'].includes(url.protocol)) return null; let id; if (url.hostname === 'youtu.be') id = url.pathname.split('/')[1]; else if (['youtube.com','www.youtube.com','m.youtube.com','youtube-nocookie.com','www.youtube-nocookie.com'].includes(url.hostname)) { const parts = url.pathname.split('/'); id = ['shorts','embed','live'].includes(parts[1]) ? parts[2] : url.pathname === '/watch' ? url.searchParams.get('v') : null; } return /^[\w-]{11}$/.test(id || '') ? id : null; } catch { return null; } }
 if (!category) { location.href = 'home.html'; } else {
-  const title = category.title.replace(' ', '<br><em>') + '</em>';
-  document.querySelector('#category-title').innerHTML = title;
+  document.querySelector('#category-title').textContent = category.title.toLocaleUpperCase('pl');
   document.title = `${category.title} — Złota Boja`;
   const progress = document.querySelector('#progress'); if (progress) progress.textContent = `KROK ${String(index + 1).padStart(2,'0')} / ${String(categories.length).padStart(2,'0')}`;
   const number = document.querySelector('#category-number'); if (number) number.textContent = `KATEGORIA ${String(index + 1).padStart(2,'0')}`;
