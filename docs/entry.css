@@ -3,3 +3,5 @@
 @media(max-width:700px){.entry-main{background-position:center,center top}}
 .login-body.entry-body{background-color:#061322;background-image:linear-gradient(90deg,rgba(5,16,30,.78),rgba(5,16,30,.36) 48%,rgba(5,16,30,.08)),url('assets/boja-wspomnienia-razem.png');background-position:center,center top;background-size:cover;background-repeat:no-repeat;background-attachment:fixed}.entry-body::before{display:none}.entry-body .entry-header{background:transparent;border-bottom:1px solid #d5ab6170}.entry-body .entry-main{background:transparent}
 @media(max-width:700px){.login-body.entry-body{background-image:linear-gradient(180deg,rgba(5,16,30,.65),rgba(5,16,30,.82) 55%,rgba(5,16,30,.65)),url('assets/boja-wspomnienia-razem.png');background-size:cover,100% auto;background-position:center,center top;background-repeat:no-repeat;background-attachment:scroll}}
+
+.entry-projector{display:inline-block;margin-top:24px;color:#f5d490;font:700 12px/1.5 Manrope,sans-serif;letter-spacing:.04em;text-decoration:underline;text-underline-offset:5px}

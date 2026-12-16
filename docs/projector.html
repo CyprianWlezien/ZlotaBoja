@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Pokaz filmów — Złota Boja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="media.css">
+  <link rel="stylesheet" href="category-marine.css">
+  <link rel="stylesheet" href="projector.css">
+</head>
+<body class="category-body projector-body">
+  <main class="vote-page">
+    <header class="category-masthead">
+      <a class="category-brand" href="index.html"><img class="category-logo-mark" src="assets/logo-boja-nowe.png" alt=""> ZŁOTA BOJA</a>
+      <a class="category-home" href="index.html">STRONA GŁÓWNA</a>
+    </header>
+    <section class="category-heading" aria-labelledby="category-title">
+      <p class="category-kicker"><span aria-hidden="true"></span><span id="category-number"></span><span aria-hidden="true"></span></p>
+      <h1 id="category-title"></h1>
+      <p class="category-subtitle">Obejrzyjmy razem nasze wspólne chwile.</p>
+      <span class="category-progress" id="progress"></span>
+    </section>
+    <div class="page-nominees" id="nominees"></div>
+    <nav class="page-actions" aria-label="Nawigacja po kategoriach">
+      <a class="back-link" id="back-link" href="index.html">← STRONA GŁÓWNA</a>
+      <div class="category-action-middle"><span class="wave-symbol" aria-hidden="true">≈</span></div>
+      <a class="next-button" id="next-link" href="index.html">DALEJ →</a>
+    </nav>
+  </main>
+  <script src="data.js"></script>
+  <script src="projector.js"></script>
+</body>
+</html>
