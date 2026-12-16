@@ -35,6 +35,18 @@
   document.querySelector('#category-number').textContent = `KATEGORIA ${String(index + 1).padStart(2, '0')}`;
   document.querySelector('#progress').textContent = `${String(index + 1).padStart(2, '0')} / ${String(categories.length).padStart(2, '0')}`;
   document.querySelector('#nominees').innerHTML = category.nominees.map(nominee => `<article class="nominee nominee-card"><div class="avatar" style="--card-color:${escapeText(nominee.color)}">${media(nominee)}</div><div class="nominee-pick"><span class="nominee-name">${escapeText(nominee.name)}</span></div></article>`).join('');
+  const cards = document.querySelectorAll('#nominees .nominee-card');
+  const matchingCards = Array.from(cards).filter((card, i) => /\bmorek\b/iu.test(category.nominees[i].name));
+  const surpriseIndex = Math.floor(Math.random() * (matchingCards.length + 1));
+  if (surpriseIndex < matchingCards.length) {
+    const surprise = document.createElement('img');
+    surprise.className = 'nominee-surprise';
+    surprise.src = 'assets/morek-w-kasku.png';
+    surprise.alt = '';
+    surprise.setAttribute('aria-hidden', 'true');
+    matchingCards[surpriseIndex].classList.add('has-surprise');
+    matchingCards[surpriseIndex].appendChild(surprise);
+  }
   const back = document.querySelector('#back-link');
   if (index > 0) { back.href = `projector.html?category=${index - 1}`; back.textContent = '← POPRZEDNIA KATEGORIA'; }
   const next = document.querySelector('#next-link');
