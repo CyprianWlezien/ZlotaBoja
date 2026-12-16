@@ -51,5 +51,5 @@
   if (index > 0) { back.href = `projector.html?category=${index - 1}`; back.textContent = '← POPRZEDNIA KATEGORIA'; }
   const next = document.querySelector('#next-link');
   if (index < categories.length - 1) next.href = `projector.html?category=${index + 1}`;
-  else { next.href = 'projector.html?category=0'; next.textContent = 'OD POCZĄTKU ↺'; }
+  else { next.href = 'leaders.html'; next.textContent = 'ZOBACZ LIDERÓW →'; }
 })();
